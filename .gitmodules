@@ -1,6 +1,6 @@
-[submodule "mscs_utrgv_cs6330_intro_2_ds"]
-	path = mscs_utrgv_cs6330_intro_2_ds
-	url = git@github.com:intothedeep/mscs_cs6330_intro_2_ds.git
+[submodule "mscs_utrgv_cs6344_intro_2_ds"]
+	path = mscs_utrgv_cs6344_intro_2_ds
+	url = git@github.com:intothedeep/mscs_utrgv_cs6344_intro_2_ds.git
 [submodule "mscs_utrgv_cs6371_robot"]
 	path = mscs_utrgv_cs6371_robot
 	url = git@github.com:intothedeep/mscs_utrgv_cs6371_robot.git
@@ -16,3 +16,6 @@
 [submodule "ta_cs3320_ai_python"]
 	path = ta_cs3320_ai_python
 	url = git@github.com:intothedeep/mscs_utrgv_ta_cs3320_ai_python.git
+[submodule "mscs_utrgv_dr_contina"]
+	path = mscs_utrgv_dr_contina
+	url = git@github.com:intothedeep/mscs_utrgv_dr_contina.git
